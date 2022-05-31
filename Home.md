@@ -1,1 +1,1 @@
-Bump's wiki is hosted there: https://gugu-docs.guizhanss.net/Bump
+Bump's wiki is hosted there: https://gugu-docs.guizhanss.net/bump
